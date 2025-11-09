@@ -25,5 +25,5 @@ It’s a modern, responsive, and interactive webpage that represents my journey 
 ## 💻 Demo 
 <img width="1512" height="829" alt="Screenshot 2025-11-09 at 11 48 47 PM" src="https://github.com/user-attachments/assets/5d98c8fe-8303-407a-b948-6eacb34d74b2" />
 <img width="1512" height="829" alt="Screenshot 2025-11-09 at 11 48 56 PM" src="https://github.com/user-attachments/assets/2e5127ab-7e16-44c6-b247-0a9d9a43ad39" />
-![Uploading Screenshot 2025-11-09 at 11.49.01 PM.png…]()
+<img width="1512" height="829" alt="Screenshot 2025-11-09 at 11 49 01 PM" src="https://github.com/user-attachments/assets/dcdddda7-37ef-4f59-9477-b9319856df2a" />
 
