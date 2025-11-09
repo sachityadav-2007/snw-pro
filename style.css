@@ -11,7 +11,8 @@ body {
   line-height: 1.6;
   background: #f9f9f9;
   color: #333;
-  transition: background 0.4s, color 0.4s;
+
+
 }
 
 header {
@@ -42,6 +43,11 @@ nav a {
   color: #fff;
   font-weight: 500;
   transition: color 0.3s;
+}
+nav{
+  
+
+  box-shadow:#00bcd4;
 }
 
 nav a:hover {
@@ -148,7 +154,6 @@ h2 {
   font-size: 1.1rem;
 }
 
-/* ===== RESUME ===== */
 .resume-container {
   display: flex;
   justify-content: center;
